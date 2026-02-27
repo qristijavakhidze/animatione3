@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f7f1ed;
+    padding:40px;
+}
+
+.container{
+    display:flex;
+    gap:50px;
+}
+
+
+
+.products{
+    flex:3;
+}
+
+h1{
+    margin-bottom:30px;
+    font-size:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:30px;
+}
+
+.card{
+    background:white;
+    border-radius:14px;
+    padding:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.05);
+    transition:0.3s;
+    position:relative;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card img{
+    width:100%;
+    height:170px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.price{
+    color:#c85a35;
+    font-weight:bold;
+    margin:8px 0 12px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    border:none;
+    border-radius:25px;
+    background:#f3e4dd;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#c85a35;
+    color:white;
+}
+
+/* RIGHT */
+
+.cart{
+    flex:1;
+    background:white;
+    border-radius:14px;
+    padding:25px;
+    height:fit-content;
+    box-shadow:0 6px 15px rgba(0,0,0,0.05);
+}
+
+.cart h2{
+    color:#c85a35;
+    margin-bottom:20px;
+}
+
+.cart-item{
+    margin-bottom:15px;
+}
+
+.cart-top{
+    display:flex;
+    justify-content:space-between;
+    font-size:14px;
+}
+
+.qty-controls{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-top:5px;
+}
+
+.qty-controls button{
+    width:25px;
+    height:25px;
+    border-radius:50%;
+    padding:0;
+}
+
+.remove{
+    color:red;
+    font-size:12px;
+    cursor:pointer;
+    margin-left:10px;
+}
+
+.total{
+    margin-top:20px;
+    font-weight:bold;
+    border-top:1px solid #eee;
+    padding-top:15px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.confirm{
+    margin-top:15px;
+    background:#c85a35;
+    color:white;
+}
+
+.confirm:hover{
+    background:#a94426;
+}
+
+.empty{
+    color:gray;
+    font-size:14px;
+}
+
+
+
+.fly{
+    position:fixed;
+    width:40px;
+    height:40px;
+    border-radius:50%;
+    pointer-events:none;
+    transition:all 0.8s ease-in-out;
+    z-index:999;
+}
